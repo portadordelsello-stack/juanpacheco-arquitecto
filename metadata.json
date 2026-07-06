@@ -1,0 +1,6 @@
+{
+  "name": "InfraArchitecture Flow",
+  "description": "Visualización animada de arquitectura de infraestructura que integra WordPress, Minecraft en GCP, Ubuntu y Gemini AI, centrada en el perfil del Arquitecto.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
